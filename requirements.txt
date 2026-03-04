@@ -1,0 +1,17 @@
+aesthetic_predictor_v2_5==2024.12.18.1
+diffusers==0.33.1
+hpsv2x==1.2.0
+image_reward==1.5
+matplotlib==3.10.5
+nltk==3.9.1
+numpy==2.3.2
+opencv_python==4.11.0.86
+packaging==25.0
+Pillow==11.3.0
+scipy==1.16.1
+torch==2.7.0
+torch_xla==2.7.0
+torchmetrics==1.7.1
+torchvision==0.22.0
+tqdm==4.67.1
+transformers==4.50.0
